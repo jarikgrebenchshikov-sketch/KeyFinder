@@ -1,0 +1,15 @@
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.venv/
+
+# Local environment and editor files
+.env
+.env.local
+.vscode/
